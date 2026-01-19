@@ -1,8 +1,23 @@
-version: '3.8'
+version: "3.9"
 
 services:
-  telegram-bot:
-    build: .
-    container_name: bot
-    restart: always
+  kahome_bot:
+    build:
+      context: ../../bots/kahome
+      dockerfile: Dockerfile
 
+    container_name: kahome_bot
+
+    restart: unless-stopped
+    networks:
+      - backend
+    env_file:
+      - .env
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+networks:
+    backend:
+        name: backend

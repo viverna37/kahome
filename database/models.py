@@ -4,8 +4,10 @@ from datetime import datetime
 
 from sqlalchemy.orm import relationship
 
+from database.db import Base
+
+
 # Создаем базовый класс для декларативных моделей
-Base = declarative_base()
 
 
 class User(Base):

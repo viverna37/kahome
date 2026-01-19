@@ -25,6 +25,7 @@ async def main():
     storage = MemoryStorage()
     dp = Dispatcher(storage=storage)
     await db.init(config.db.url)
+    print(config.db.url)
     await db.create_tables()
     dp["config"] = config
     dp["dp"] = dp

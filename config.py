@@ -30,7 +30,7 @@ class Config:
 def load_config(path: str = None) -> Config:
     env = Env()
     env.read_env(path)
-
+    print(env.str("USER_DB"))
     return Config(
         tg_bot=TgBot(
             token=env.str("BOT_TOKEN"),
@@ -39,7 +39,7 @@ def load_config(path: str = None) -> Config:
         db=DbConfig(
             host=env.str("HOST"),
             password=env.str("PASSWORD"),
-            user=env.str("USER"),
+            user=env.str("USER_DB"),
             database=env.str("DATABASE"),
             port=env.int("PORT")
         )

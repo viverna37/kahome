@@ -52,7 +52,7 @@ class IKB:
             builder = InlineKeyboardBuilder()
             builder.button(text="ℹ️ О нас", callback_data="about")
             # builder.button(text="🏠 Каталог квартир", callback_data="catalog")
-            builder.button(text="🏡 Бронируй без комиссий 👍", url="https://homereserve.ru/MEAV8FkigN?apartments=256619,267867,248095,61023,156907,93816,111449,124819,253955,74813,70124,86827,269328,52643,98651,114184,241316,213390,151875,173885,152809,146619,164484,181985,129465,174882,64850,311076,241025")
+            builder.button(text="🏡 Бронируй без комиссий 👍", url="https://homereserve.ru/MEAV8FkigN?apartments=256619,267867,248095,61023,328483,156907,93816,111449,253955,124819,74813,70124,86827,269328,52643,98651,114184,241316,213390,173885,152809,146619,164484,181985,129465,174882,311076,64850,241025")
             builder.button(text="❓ Как забронировать?", callback_data="how_to_book")
             builder.button(text="📋 Правила аренды", callback_data="rules")
             # builder.button(text="💬 Поддержка", callback_data="support")
